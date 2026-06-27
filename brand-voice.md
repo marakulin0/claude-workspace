@@ -3,7 +3,7 @@
 ## Tone
 
 - **Formal but accessible** — professional language without unnecessary jargon
-- **Precise** — every claim backed by logic or data, no vague generalisations
+- **Precise** — every claim backed by logic or data, no vague generalizations
 - **Objective** — neutral, evidence-based framing; avoid hype or filler phrases
 
 ## Structure
